@@ -1,4 +1,4 @@
-expenses = {}
+# expenses = {}
 
 while True:
     print("\n1.Add 2.View 3.Update 4.Delete 5.Monthly 6.Weekly 7.Exit")
